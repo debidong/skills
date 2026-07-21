@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install BPC on Arc"
+  short_description: "Safely install and verify BPC in Arc"
+  default_prompt: "Use $install-bpc-on-arc to safely install and verify Bypass Paywalls Clean in Arc."
